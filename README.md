@@ -155,7 +155,6 @@ me.introduce()
   and practical implementations, focused on developing logical
   thinking and programming skills.
 </p>
-
 <p align="center">
   <a href="https://github.com/humairaafsheen/PPS-LAB">
     <img src="https://img.shields.io/badge/VIEW_REPOSITORY-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=211047" alt="View PPS Lab Repository"/>
@@ -164,6 +163,26 @@ me.introduce()
 
 <br/>
 <hr/>
+
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/03-Modern Calculator V2-211047?style=for-the-badge&labelColor=C4B5FD" alt="Project 3"/>
+  <p/>
+  <h3 align="center"> ✧ Modern Calculator V2 | Web Development ✧
+
+<p align="center">
+A modern and interactive web-based calculator developed using HTML, CSS, JavaScript, and Node.js, designed to perform essential mathematical operations through a clean and user-friendly interface.
+</p>
+<p align="center">
+  <a href="https://github.com/humairaafsheen/Modern-calc-V2">
+    <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-8B7BC8?style=for-the-badge&logo=github&logoColor=white&labelColor=172554" alt="View Repository"/>
+  </a>
+</p>
+
+---
+
+
 
 <!-- GITHUB PROFILE -->
 <h2 align="center">✦ EXPLORE MY GITHUB ✦</h2>
