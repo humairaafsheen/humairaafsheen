@@ -169,7 +169,7 @@ me.introduce()
 <p align="center">
   <img src="https://img.shields.io/badge/03-Modern Calculator V2-211047?style=for-the-badge&labelColor=C4B5FD" alt="Project 3"/>
   <p/>
-  <h3 align="center"> ✧ Modern Calculator V2 | Web Development ✧
+  <h3 align="center"> ✧ Modern Calculator | Web Development ✧
 
 <p align="center">
 A modern and interactive web-based calculator developed using HTML, CSS, JavaScript, and Node.js, designed to perform essential mathematical operations through a clean and user-friendly interface.
