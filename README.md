@@ -111,10 +111,10 @@ me.introduce()
 
 
 
-
+---
 
 <h2 align="center">🌌 PROJECTS & REPOSITORIES</h2>
-
+---
 <p align="center">
   <i>Exploring ideas, writing code, and growing through practice.</i>
 </p>
@@ -251,7 +251,6 @@ const myJourney = {
 console.log("The journey has just begun! ");
 ```
 
----
 ---
 
 
