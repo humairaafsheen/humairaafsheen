@@ -233,74 +233,39 @@ A modern and interactive web-based calculator developed using HTML, CSS, JavaScr
 
 
 
+
 ## 💭 MY MINDSET
 
-```javascript
-const myJourney = {
-    mindset: "Never stop learning",
-    passion: "Programming and technology",
-    process: [
-        "Learn",
-        "Practice",
-        "Build",
-        "Improve"
-    ],
-    goal: "Grow into a skilled AI/ML Developer"
-};
-
-console.log("The journey has just begun! ");
----
-
----
-
-
-
-<p align="center">
-  <img src="https://img.shields.io/badge/✧_DREAM._CREATE._INNOVATE._✧-211047?style=flat-square&labelColor=8B5CF6" alt="Dream Create Innovate"/>
-</p>
----
+```python
+class MyMindset:
+    mindset = "Never stop learning"
+    passion = "Programming and technology"
+    process = ["Learn", "Practice", "Build", "Improve"]
+    goal = "Grow into a skilled AI/ML Developer"
+```
 <h2 align="center"> MY PORTFOLIO</h2>
 
 <p align="center">
   <a href="https://humairaafsheen.github.io/Humaira-portfolio/">
-    <img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-6C4AB6?style=for-the-badge&logoColor=white" alt="Visit My Portfolio"/>
+    <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-6C4AB6?style=for-the-badge" alt="My Portfolio"/>
   </a>
 </p>
 
-
 ---
+
 ## 🤝 LET'S CONNECT
 
 <p align="center">
-  <a href="https://github.com/humairaafsheen">
-    <img src="https://img.shields.io/badge/GitHub-FOLLOW%20MY%20JOURNEY-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1120"/>
-  </a>
-</p>
-
-<p align="center">
-  <b>      LEARN • CREATE • EXPLORE • GROW </b>
-</p>
-
-<p align="center">
-  <i>Thanks for visiting my profile! Have a great day. ✨</i>
-</p>
-
-<h2 align="center">🌌 Let's Connect & Grow Together</h2>
-
-<p align="center">
-  <i>Have an idea, opportunity, or just want to connect? Feel free to reach out!</i>
-</p>
-
-<p align="center">
   <a href="mailto:humairaafsheen3@gmail.com">
-    <img src="https://img.shields.io/badge/Email-humairaafsheen3@gmail.com-9B72CF?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-6C4AB6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <br/><br/>
   <a href="https://github.com/humairaafsheen">
-    <img src="https://img.shields.io/badge/GitHub-humairaafsheen-29234D?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-242038?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
 <p align="center">
-  <i>✨ Let's collaborate, innovate, and build something meaningful!</i>
+  <b>LEARN • CREATE • EXPLORE • GROW</b>
+  <br/>
+  Thanks for visiting my profile! 💜
 </p>
