@@ -259,6 +259,13 @@ console.log("The journey has just begun! ");
 <p align="center">
   <img src="https://img.shields.io/badge/✧_DREAM._CREATE._INNOVATE._✧-211047?style=flat-square&labelColor=8B5CF6" alt="Dream Create Innovate"/>
 </p>
+<h2 align="center">🐍 MY PORTFOLIO</h2>
+
+<p align="center">
+  <a href="https://humairaafsheen.github.io/Humaira-portfolio/">
+    <img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-6C4AB6?style=for-the-badge&logoColor=white" alt="Visit My Portfolio"/>
+  </a>
+</p>
 
 
 ---
