@@ -243,13 +243,6 @@ class MyMindset:
     process = ["Learn", "Practice", "Build", "Improve"]
     goal = "Grow into a skilled AI/ML Developer"
 ```
-<h2 align="center"> MY PORTFOLIO</h2>
-
-<p align="center">
-  <a href="https://humairaafsheen.github.io/Humaira-portfolio/">
-    <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-6C4AB6?style=for-the-badge" alt="My Portfolio"/>
-  </a>
-</p>
 
 ---
 
@@ -263,7 +256,11 @@ class MyMindset:
     <img src="https://img.shields.io/badge/GitHub-242038?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
-
+<p align="center">
+  <a href="https://humairaafsheen.github.io/Humaira-portfolio/">
+    <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-6C4AB6?style=for-the-badge" alt="My Portfolio"/>
+  </a>
+</p>
 <p align="center">
   <b>LEARN • CREATE • EXPLORE • GROW</b>
   <br/>
