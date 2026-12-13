@@ -230,21 +230,46 @@ A modern and interactive web-based calculator developed using HTML, CSS, JavaScr
 
 
 
+<div align="center">
 
-
-
-
-## 💭 MY MINDSET
+<table>
+<tr>
+<td align="center" bgcolor="#17152A">
+<b>💜MY MINDSET</b><br/>
+<sub>MY PHILOSOPHY • PYTHON</sub>
+</td>
+</tr>
+<tr>
+<td bgcolor="#101323">
 
 ```python
-class MyMindset:
-    mindset = "Never stop learning"
-    passion = "Programming and technology"
-    process = ["Learn", "Practice", "Build", "Improve"]
-    goal = "Grow into a skilled AI/ML Developer"
+class MyJourney:
+    def __init__(self):
+        self.mindset = "Never stop learning"
+        self.passion = "Technology & Innovation"
+        self.process = [
+            "Learn", "Practice",
+            "Build", "Improve"
+        ]
+        self.goal = "AI/ML Engineer"
+
+    def keep_growing(self):
+        return "Dream. Develop. Deliver."
 ```
 
----
+</td>
+</tr>
+</table>
+
+**✦ ALWAYS LEARNING • ALWAYS BUILDING • ALWAYS EVOLVING ✦**
+
+</div>
+
+
+ 
+
+
+
 
 ## 🤝 LET'S CONNECT
 
