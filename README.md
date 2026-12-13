@@ -25,7 +25,7 @@ class HumairaAfsheen:
         self.name = "Humaira Afsheen"
         self.username = "humairaafsheen"
         self.role = "Aspiring AI/ML Developer"
-
+        self .email = "humairaafsheen3@gmail.com"
         self.technologies = [
             "Python",
             "C",
