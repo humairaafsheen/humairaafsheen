@@ -283,7 +283,7 @@ class MyJourney:
 </p>
 <p align="center">
   <a href="https://humairaafsheen.github.io/Humaira-portfolio/">
-    <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-6C4AB6?style=for-the-badge" alt="My Portfolio"/>
+    <img src="https://img.shields.io/badge/🌐_PORTFOLIO-6C4AB6?style=for-the-badge" alt="Portfolio"/>
   </a>
 </p>
 <p align="center">
