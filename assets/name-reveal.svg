@@ -1,0 +1,65 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="125" viewBox="0 0 800 125">
+
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="48%" stop-color="#E6D7FF"/>
+      <stop offset="100%" stop-color="#B9A0FF"/>
+    </linearGradient>
+
+    <linearGradient id="shine"
+       gradientUnits="userSpaceOnUse"
+       x1="-250" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+
+      <animate attributeName="x1"
+        from="-250" to="1050"
+        dur="4s" begin="0.8s" fill="freeze"/>
+
+      <animate attributeName="x2"
+        from="0" to="1300"
+        dur="4s" begin="0.8s" fill="freeze"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-40%"
+            width="140%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g opacity="0">
+    <animate attributeName="opacity"
+      from="0" to="1" dur="1.4s"
+      begin="0s" fill="freeze"/>
+
+    <text x="400" y="76"
+      text-anchor="middle"
+      font-family="Segoe UI, Arial, sans-serif"
+      font-size="48"
+      font-weight="700"
+      letter-spacing="2"
+      fill="url(#violet)"
+      filter="url(#softGlow)">HUMAIRA AFSHEEN</text>
+
+    <text x="400" y="76"
+      text-anchor="middle"
+      font-family="Segoe UI, Arial, sans-serif"
+      font-size="48"
+      font-weight="700"
+      letter-spacing="2"
+      fill="url(#shine)">HUMAIRA AFSHEEN</text>
+
+    <rect x="170" y="94" width="460" height="1"
+      rx="1" fill="#BCA7FF" opacity="0.5"/>
+  </g>
+</svg>
