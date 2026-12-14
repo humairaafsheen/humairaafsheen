@@ -12,7 +12,7 @@
 </td>
 <td width="32%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/humairaafsheen/humairaafsheen/main/digital-core.gif" width="190" alt="Digital Core"/>
+<img src="https://raw.githubusercontent.com/humairaafsheen/humairaafsheen/main/digital-core-bright.gif" width="190" alt="Digital Core"/>
 
 </td>
 </tr>
