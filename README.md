@@ -10,17 +10,6 @@
   alt="Introduction"/>
 </p>
 
-<p align="center">
-  <i>Turning logic into intelligence, ideas into innovation, and code into meaningful solutions.</i>
-</p>
-
-<p align="center">
-  <img src="digital-core-bright.gif" width="105" alt="Glowing Digital Core"/>
-</p>
-
-<p align="center">
-  <b>✦ LEARN &nbsp; • &nbsp; BUILD &nbsp; • &nbsp; EVOLVE ✦</b>
-</p>
 
 <p align="center">
   <i>Turning logic into intelligence, ideas into innovation, and code into meaningful solutions.</i>
