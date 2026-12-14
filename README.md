@@ -196,9 +196,16 @@ A modern and interactive web-based calculator developed using HTML, CSS, JavaScr
     <img src="https://img.shields.io/badge/VISIT_MY_GITHUB-C4B5FD?style=for-the-badge&logo=github&logoColor=white&labelColor=211047" alt="Visit My GitHub"/>
   </a>
 </p>
-
-
-
+<!-- PORTFOLIO -->
+<h2 align="center">✦ EXPLORE MY PORTFOLIO ✦</h2>
+<p align="center">
+  <i>Where ideas take shape through code, creativity, and continuous learning.</i>
+</p>
+<p align="center">
+  <a href="https://humairaafsheen.github.io/Humaira-portfolio/">
+    <img src="https://img.shields.io/badge/🌐_PORTFOLIO-6C4AB6?style=for-the-badge" alt="Portfolio"/>
+  </a>
+</p>
 
 <h2 align="center">📊 MY GITHUB JOURNEY</h2>
 
