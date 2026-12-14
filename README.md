@@ -132,15 +132,6 @@ me.introduce()
 
 
 
-
-
-<h2 align="center">💜 WHO AM I?</h2>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=19&duration=3500&pause=1000&color=D8B4FE&center=true&vCenter=true&width=750&height=45&lines=An+Aspiring+AI%2FML+Engineer;Curious+Mind.+Creative+Thinker.+Lifelong+Learner."
-    alt="Who am I?"
-  />
 </p>
 
 <p align="center">
@@ -149,6 +140,15 @@ me.introduce()
     alt="My Introduction"
   />
 </p>
+
+
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=19&duration=3500&pause=1000&color=D8B4FE&center=true&vCenter=true&width=750&height=45&lines=An+Aspiring+AI%2FML+Engineer;Curious+Mind.+Creative+Thinker.+Lifelong+Learner."
+    alt="Who am I?"
+  />
+
 
 <p align="center">
   I'm an aspiring AI/ML Engineer with a strong interest in programming
