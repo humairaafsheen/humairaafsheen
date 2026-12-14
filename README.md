@@ -1,8 +1,7 @@
 
-
 <table>
 <tr>
-<td width="72%" align="center" valign="middle">
+<td width="68%" align="center" valign="middle">
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=42&duration=3000&pause=1000&color=C4A7FF&center=true&vCenter=true&width=550&height=90&lines=Humaira+Afsheen" width="100%" alt="Humaira Afsheen"/>
 
@@ -11,13 +10,16 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=BCA7FF&center=true&vCenter=true&width=550&height=65&lines=ASPIRING+AI%2FML+ENGINEER;LEARN+%E2%9C%A6+CODE+%E2%9C%A6+CREATE;BUILDING+LOGIC+INTO+INNOVATION" width="100%" alt="Introduction"/>
 
 </td>
-<td width="28%" align="center" valign="middle">
+<td width="32%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/humairaafsheen/humairaafsheen/main/digital-core.gif" width="160" alt="Digital Core"/>
+<img src="https://raw.githubusercontent.com/humairaafsheen/humairaafsheen/main/digital-core.gif" width="190" alt="Digital Core"/>
 
 </td>
 </tr>
 </table>
+
+
+
 
 <p align="center">
   <i>Turning logic into intelligence, ideas into innovation, and code into meaningful solutions.</i>
