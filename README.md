@@ -1,19 +1,26 @@
 
-<h1 align="center">Hi, I'm Humaira Afsheen 👋</h1>
-
-<h3 align="center">
-  Aspiring AI/ML Engineer
-</h3>
 
 <p align="center">
-  Learning • Coding • Creating
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=42&duration=3000&pause=1000&color=C4A7FF&center=true&vCenter=true&width=650&height=90&lines=Humaira+Afsheen"
+    alt="Humaira Afsheen"
+  />
 </p>
 
 <p align="center">
-  💜 Python • C • HTML • CSS • JavaScript
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=3&section=header&reversal=false"
+    width="65%"
+    alt=""
+  />
 </p>
 
----
+<p align="center">
+  <b>ASPIRING AI/ML ENGINEER</b>
+  <br/>
+  <sub>LEARN ✦ CODE ✦ CREATE ✦ INNOVATE</sub>
+</p>
+
 
 
 ## 👩🏻‍💻 WHO AM I?
