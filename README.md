@@ -1,14 +1,18 @@
 
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=42&duration=3000&pause=1000&color=C4A7FF&center=true&vCenter=true&width=650&height=75&lines=Humaira+Afsheen"
-  alt="Humaira Afsheen"/>
-</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=BCA7FF&center=true&vCenter=true&width=650&height=45&lines=ASPIRING+AI%2FML+ENGINEER;LEARN+%E2%9C%A6+CODE+%E2%9C%A6+CREATE;BUILDING+LOGIC+INTO+INNOVATION"
-  alt="Introduction"/>
+  <img src="./assets/name-reveal.svg"
+       width="100%"
+       alt="Humaira Afsheen"/>
 </p>
+
+
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=BCA7FF&center=true&vCenter=true&width=650&lines=AI%2FML+Developer;Aspiring+Machine+Learning+Engineer;Building+Ideas+with+Code"
+  alt="AI/ML Developer"/>
+</h3>
 
 
 <p align="center">
