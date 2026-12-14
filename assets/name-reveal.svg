@@ -29,7 +29,7 @@
 
     <filter id="softGlow" x="-20%" y="-40%"
             width="140%" height="180%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feGaussianBlur stdDeviation="5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
