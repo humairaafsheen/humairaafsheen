@@ -189,12 +189,12 @@ A modern and interactive web-based calculator developed using HTML, CSS, JavaScr
   </a>
 </p>
 
+
 ---
 
 
-
 <!-- GITHUB PROFILE -->
-<h2 align="center">✦ EXPLORE MY GITHUB ✦</h2>
+<h3 align="center"> ✦ EXPLORE MY GITHUB ✦
 
 <p align="center">
   <i>Every repository tells a story of learning, creativity and growth.</i>
@@ -205,8 +205,10 @@ A modern and interactive web-based calculator developed using HTML, CSS, JavaScr
     <img src="https://img.shields.io/badge/_GITHUB-C4B5FD?style=for-the-badge&logo=github&logoColor=white&labelColor=211047" alt="GitHub"/>
   </a>
 </p>
+
 <!-- PORTFOLIO -->
-<h2 align="center">✦ EXPLORE MY PORTFOLIO ✦</h2>
+<h3 align="center"> ✦ EXPLORE MY PORTFOLIO ✦
+  
 <p align="center">
   <i>Where ideas take shape through code, creativity, and continuous learning.</i>
 </p>
@@ -215,7 +217,7 @@ A modern and interactive web-based calculator developed using HTML, CSS, JavaScr
     <img src="https://img.shields.io/badge/🌐_PORTFOLIO-6C4AB6?style=for-the-badge" alt="Portfolio"/>
   </a>
 </p>
-
+---
 <h2 align="center">📊 MY GITHUB JOURNEY</h2>
 
 <p align="center">
