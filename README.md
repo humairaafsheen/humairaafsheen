@@ -7,19 +7,28 @@
   />
 </p>
 
+
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=3&section=header&reversal=false"
-    width="65%"
-    alt=""
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=BCA7FF&center=true&vCenter=true&width=700&height=90&lines=Aspiring+AI%2FML+Engineer;Building+Logic+into+Innovation;Exploring+Programming+%26+Machine+Learning"
+  alt="Aspiring AI/ML Engineer"/>
 </p>
 
 <p align="center">
-  <b>ASPIRING AI/ML ENGINEER</b>
-  <br/>
-  <sub>LEARN ✦ CODE ✦ CREATE ✦ INNOVATE</sub>
+  <img src="https://img.shields.io/badge/LEARN-0B1026?style=flat-square&labelColor=30205C"/>
+  <img src="https://img.shields.io/badge/BUILD-0B1026?style=flat-square&labelColor=49347A"/>
+  <img src="https://img.shields.io/badge/EVOLVE-0B1026?style=flat-square&labelColor=7056A8"/>
 </p>
+
+<p align="center">
+  <sub>Python ✦ C ✦ HTML ✦ CSS ✦ JavaScript ✦ Machine Learning</sub>
+</p>
+
+<p align="center">
+  <i>"Turning logic into intelligence, ideas into innovation, and code into meaningful solutions."</i>
+</p>
+
+<hr/>
+
 
 
 
