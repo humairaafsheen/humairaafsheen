@@ -70,9 +70,67 @@ me = HumairaAfsheen()
 me.introduce()
 ```
 
-## ✨ ABOUT ME
 
-  <i>Exploring the possibilities of technology, one line of code at a time.</i>
+
+
+
+<!-- THE MIND INDEX | MIDNIGHT NAVY + BABY VIOLET -->
+
+<div align="center">
+
+ 
+
+## THE MIND INDEX ##
+
+  
+
+  <p>
+    <em>A DIRECTORY OF IDEAS, INTERESTS &amp; AMBITION</em>
+  </p>
+
+  <br>
+
+  <table align="center">
+    <tr>
+      <td>
+        <img src="https://img.shields.io/badge/01-INTEREST-30234F?style=flat-square&labelColor=211936&color=BCA7FF" />
+      </td>
+      <td>Artificial Intelligence &amp; Machine Learning</td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://img.shields.io/badge/02-APPROACH-30234F?style=flat-square&labelColor=211936&color=BCA7FF" />
+      </td>
+      <td>Learn by Building · Explore by Experimenting</td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://img.shields.io/badge/03-DIRECTION-30234F?style=flat-square&labelColor=211936&color=BCA7FF" />
+      </td>
+      <td>Developing Intelligent, Meaningful Solutions</td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://img.shields.io/badge/04-FOUNDATION-30234F?style=flat-square&labelColor=211936&color=BCA7FF" />
+      </td>
+      <td>Programming · Logic · Problem-Solving</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <p>
+    <strong><em>"Every discovery adds a new dimension to what I can create."</em></strong>
+  </p>
+
+  <img src="https://img.shields.io/badge/STATUS-CONSTANTLY%20EVOLVING-211B3A?style=flat-square&labelColor=15112B&color=A78BFA" />
+
+  <br><br>
+
+</div>
+
+
+
 
 
 
