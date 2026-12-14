@@ -1,25 +1,26 @@
 
-<table>
-<tr>
-<td width="68%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=42&duration=3000&pause=1000&color=C4A7FF&center=true&vCenter=true&width=550&height=90&lines=Humaira+Afsheen" width="100%" alt="Humaira Afsheen"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=42&duration=3000&pause=1000&color=C4A7FF&center=true&vCenter=true&width=650&height=75&lines=Humaira+Afsheen"
+  alt="Humaira Afsheen"/>
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=BCA7FF&center=true&vCenter=true&width=650&height=45&lines=ASPIRING+AI%2FML+ENGINEER;LEARN+%E2%9C%A6+CODE+%E2%9C%A6+CREATE;BUILDING+LOGIC+INTO+INNOVATION"
+  alt="Introduction"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=BCA7FF&center=true&vCenter=true&width=550&height=65&lines=ASPIRING+AI%2FML+ENGINEER;LEARN+%E2%9C%A6+CODE+%E2%9C%A6+CREATE;BUILDING+LOGIC+INTO+INNOVATION" width="100%" alt="Introduction"/>
+<p align="center">
+  <i>Turning logic into intelligence, ideas into innovation, and code into meaningful solutions.</i>
+</p>
 
-</td>
-<td width="32%" align="center" valign="middle">
+<p align="center">
+  <img src="digital-core-bright.gif" width="105" alt="Glowing Digital Core"/>
+</p>
 
-<img src="https://raw.githubusercontent.com/humairaafsheen/humairaafsheen/main/digital-core-bright.gif" width="190" alt="Digital Core"/>
-
-</td>
-</tr>
-</table>
-
-
-
+<p align="center">
+  <b>✦ LEARN &nbsp; • &nbsp; BUILD &nbsp; • &nbsp; EVOLVE ✦</b>
+</p>
 
 <p align="center">
   <i>Turning logic into intelligence, ideas into innovation, and code into meaningful solutions.</i>
