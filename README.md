@@ -202,7 +202,7 @@ A modern and interactive web-based calculator developed using HTML, CSS, JavaScr
 
 <p align="center">
   <a href="https://github.com/humairaafsheen">
-    <img src="https://img.shields.io/badge/VISIT_MY_GITHUB-C4B5FD?style=for-the-badge&logo=github&logoColor=white&labelColor=211047" alt="Visit My GitHub"/>
+    <img src="https://img.shields.io/badge/_GITHUB-C4B5FD?style=for-the-badge&logo=github&logoColor=white&labelColor=211047" alt="GitHub"/>
   </a>
 </p>
 <!-- PORTFOLIO -->
