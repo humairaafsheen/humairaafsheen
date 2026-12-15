@@ -68,8 +68,45 @@ class HumairaAfsheen:
 me = HumairaAfsheen()
 me.introduce()
 ```
+</p>
+
+<p align="center">
+  <img
+    src="https://img.shields.io/badge/✦%20MY%20INTRODUCTION-211047?style=for-the-badge&labelColor=5425A8"
+    alt="My Introduction"
+  />
+</p>
 
 
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=19&duration=3500&pause=1000&color=D8B4FE&center=true&vCenter=true&width=750&height=45&lines=An+Aspiring+AI%2FML+Engineer;Curious+Mind.+Creative+Thinker.+Lifelong+Learner."
+    alt="Who am I?"
+  />
+
+
+
+
+<p align="center">
+  I'm an aspiring AI/ML Engineer with a strong interest in programming
+  and intelligent technologies. I'm passionate about understanding
+  how algorithms work, developing problem-solving skills, and exploring
+  how machine learning can transform ideas into practical solutions.
+</p>
+
+
+
+<p align="center">
+  <i>Turning logic into intelligence, ideas into innovation, and code into meaningful solutions.</i>
+</p>
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/THINK-0B1120?style=for-the-badge&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/CODE-4C1D95?style=for-the-badge&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/INNOVATE-7C3AED?style=for-the-badge&logoColor=FFFFFF"/>
+</p>
 
 
 
@@ -133,41 +170,7 @@ me.introduce()
 
 </p>
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/✦%20MY%20INTRODUCTION-211047?style=for-the-badge&labelColor=5425A8"
-    alt="My Introduction"
-  />
-</p>
 
-
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=19&duration=3500&pause=1000&color=D8B4FE&center=true&vCenter=true&width=750&height=45&lines=An+Aspiring+AI%2FML+Engineer;Curious+Mind.+Creative+Thinker.+Lifelong+Learner."
-    alt="Who am I?"
-  />
-
-
-<p align="center">
-  I'm an aspiring AI/ML Engineer with a strong interest in programming
-  and intelligent technologies. I'm passionate about understanding
-  how algorithms work, developing problem-solving skills, and exploring
-  how machine learning can transform ideas into practical solutions.
-</p>
-
-
-
-<p align="center">
-  <i>Turning logic into intelligence, ideas into innovation, and code into meaningful solutions.</i>
-</p>
-
-
-<p align="center">
-  <img src="https://img.shields.io/badge/THINK-0B1120?style=for-the-badge&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/CODE-4C1D95?style=for-the-badge&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/INNOVATE-7C3AED?style=for-the-badge&logoColor=FFFFFF"/>
-</p>
 ### ⚡ My Current Toolkit
 
 - 🐍 **Python & C** — Programming fundamentals
