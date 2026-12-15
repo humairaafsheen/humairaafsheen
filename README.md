@@ -27,9 +27,9 @@
 
 <table>
   <tr>
-    <td width="100%" align="center">
-      <h3>HUMAIRA AFSHEEN</h3>
-      <p><i>Aspiring AI/ML Developer · BE Student</i></p>
+    <p align="center">
+  <img src="./assets/humaira-afsheen.svg" width="360" alt="HUMAIRA AFSHEEN"/>
+</p>
       <p>
         Building my foundation in programming and exploring the possibilities
         of Artificial Intelligence and Machine Learning. I enjoy learning
