@@ -1,6 +1,5 @@
 
 
-
 <p align="center">
   <img src="./assets/name-reveal.svg"
        width="100%"
