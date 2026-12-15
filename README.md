@@ -171,11 +171,60 @@ me.introduce()
 </p>
 
 
-### ⚡ My Current Toolkit
+<h2 align="center">⌘ THE TECHNICAL BLUEPRINT</h2>
 
-- 🐍 **Python & C** — Programming fundamentals
-- 🌐 **HTML, CSS & JavaScript** — Web development
-- 🧠 **AI & Machine Learning** — Areas I'm excited to explore
+<p align="center">
+  <i>A snapshot of the technologies shaping my development journey.</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-PROGRAMMING-CDBAFF?style=for-the-badge&labelColor=17172B" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/02-WEB%20TECHNOLOGIES-CDBAFF?style=for-the-badge&labelColor=17172B" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/03-DEV%20TOOLS-B9A2E8?style=for-the-badge&labelColor=17172B" />
+</p>
+
+---
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>01 / LOGIC CORE</h3>
+      <p><b>Programming</b></p>
+      <img src="https://skillicons.dev/icons?i=python,c&theme=dark" />
+      <p><sub>Building logical thinking, problem-solving ability and programming fundamentals.</sub></p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>02 / INTERFACE LAB</h3>
+      <p><b>Web Technologies</b></p>
+      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+      <p><sub>Creating responsive layouts and interactive web experiences.</sub></p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>03 / DEV SPACE</h3>
+      <p><b>Development Tools</b></p>
+      <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
+      <p><sub>Writing, testing, managing and documenting code.</sub></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<p align="center"><b>MY DEVELOPMENT FLOW</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-THINK-25213F?style=for-the-badge&labelColor=17172B" />
+  →
+  <img src="https://img.shields.io/badge/02-BUILD-30264E?style=for-the-badge&labelColor=17172B" />
+  →
+  <img src="https://img.shields.io/badge/03-IMPROVE-493B70?style=for-the-badge&labelColor=17172B" />
+</p>
+
+<p align="center">
+  <sub>TECHNICAL BLUEPRINT · ALWAYS EVOLVING ✦</sub>
+</p>
 <!-- Animated signature tagline -->
 
 
