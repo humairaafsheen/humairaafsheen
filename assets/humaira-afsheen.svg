@@ -1,0 +1,17 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="100" viewBox="0 0 700 100">
+  <defs>
+    <linearGradient id="nameColor" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8D79D6"/>
+      <stop offset="50%" stop-color="#C5B5FF"/>
+      <stop offset="100%" stop-color="#9180E8"/>
+    </linearGradient>
+  </defs>
+  <text x="350" y="66"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="47"
+        font-weight="bold"
+        letter-spacing="2"
+        fill="url(#nameColor)">HUMAIRA AFSHEEN</text>
+</svg>
