@@ -58,15 +58,8 @@
   <img src="https://img.shields.io/badge/04-IMPROVE-493B70?style=for-the-badge&labelColor=17172B"/>
 </p>
 
-### 03 / MY PRINCIPLE
 
-<p align="center">
-  <i>“Turning logic into intelligence, ideas into innovation, and code into meaningful solutions.”</i>
-</p>
 
-<p align="center">
-  <sub>IDENTITY · CURIOSITY · CONTINUOUS GROWTH ✦</sub>
-</p>
 
 ---
 
